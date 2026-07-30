@@ -22,4 +22,6 @@ This repository contains my work and labs completed during the Python Bootcamp.
 - Lab 10
 
 ## Screenshots
-Screenshots of completed labs and projects will be added here.
+
+### Week 1
+![Week1](screenshots/week1.png)
